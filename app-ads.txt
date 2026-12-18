@@ -1,0 +1,7 @@
+# app-ads.txt — vendedores de publicidad autorizados.
+# Pega aquí las líneas que da el panel de Unity Ads (Monetization > app-ads.txt)
+# y las de cualquier otra red. Una línea por vendedor, por ejemplo:
+# unity.com, 1234567, DIRECT, 96cabb5fbdde37a7
+#
+# IMPORTANTE: las tiendas buscan este archivo en la RAÍZ del dominio que figura
+# como "sitio web del desarrollador". Lee el apartado "app-ads.txt" del README.
