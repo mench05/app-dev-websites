@@ -1,13 +1,10 @@
 <!doctype html>
-<html lang="es" data-lang="es"
-      data-title-es="Política de privacidad · {studio}"
-      data-title-en="Privacy policy · {studio}">
+<html lang="es" data-lang="es" data-title-es="Política de privacidad" data-title-en="Privacy policy">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Política de privacidad / Privacy policy</title>
-  <meta name="description" content="Política de privacidad de nuestras aplicaciones y videojuegos. Privacy policy for our apps and games.">
-  <meta name="theme-color" content="#6b4eff">
+  <meta name="description" content="Política de privacidad del juego. Privacy policy for the game.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="es" href="privacy.html?lang=es">
   <link rel="alternate" hreflang="en" href="privacy.html?lang=en">
@@ -20,388 +17,366 @@
     <noscript>
       <nav class="noscript-nav">
         <a href="index.html">Inicio / Home</a>
-        <a href="support.html">Soporte / Support</a>
         <a href="privacy.html">Privacidad / Privacy</a>
         <a href="terms.html">Términos / Terms</a>
+        <a href="support.html">Soporte / Support</a>
       </nav>
+      <p class="noscript-nav">Sin JavaScript se muestran todos los apartados, también los que no afectan a este juego. / Without JavaScript every section is shown, including those that do not apply to this game.</p>
     </noscript>
   </div>
 
-  <main id="main" class="page">
-    <div class="wrap">
-      <header class="doc-head">
-        <h1><span lang="es">Política de privacidad</span><span lang="en">Privacy policy</span></h1>
-        <p class="updated">
-          <span lang="es">Última actualización:</span><span lang="en">Last updated:</span>
-          <time data-date="privacyUpdated">2026</time>
-        </p>
-      </header>
+  <main id="main" class="page wrap">
+    <h1><span lang="es">Política de privacidad</span><span lang="en">Privacy policy</span></h1>
+    <p class="updated">
+      <span lang="es">Última actualización:</span><span lang="en">Last updated:</span>
+      <time data-date="privacyUpdated"></time>
+    </p>
+    <ol id="toc"></ol>
 
-      <div class="doc">
-        <aside>
-          <p class="toc-title"><span lang="es">Contenido</span><span lang="en">Contents</span></p>
-          <ol id="toc"></ol>
-        </aside>
+    <article class="legal">
 
-        <article class="legal">
-          <div class="note" data-app-only hidden>
-            <p>
-              <span lang="es">Esta versión describe la aplicación <strong data-app-name></strong>. Solo aparecen los apartados que le afectan.</span>
-              <span lang="en">This version describes the app <strong data-app-name></strong>. Only the sections that apply to it are shown.</span>
-            </p>
-            <dl id="app-summary"></dl>
-          </div>
 
-          <div class="note" data-generic-only>
-            <p>
-              <span lang="es">Esta política cubre todas nuestras aplicaciones. Algunos apartados solo afectan a las que tienen anuncios, compras o estadísticas. En la ficha de cada aplicación hay un enlace a su versión concreta.</span>
-              <span lang="en">This policy covers all of our apps. Some sections only apply to apps with ads, purchases or analytics. Each app's page links to its own version.</span>
-            </p>
-          </div>
-
-          <!-- 1 -->
-          <section id="who">
-            <h2><span lang="es">Quiénes somos</span><span lang="en">Who we are</span></h2>
-            <div lang="es">
-              <p><strong data-v="legalName">El estudio</strong> (<span data-v="country">España</span>) es el responsable del tratamiento de los datos personales relacionados con sus aplicaciones, sus videojuegos y este sitio web. En este texto, «nosotros» se refiere a <span data-v="studio">el estudio</span> y «la Aplicación» a cualquiera de nuestras aplicaciones o juegos.</p>
-              <p>Para cualquier asunto de privacidad, escribe a <span data-v="email">nuestro correo de contacto</span>.</p>
-            </div>
-            <div lang="en">
-              <p><strong data-v="legalName">The studio</strong> (<span data-v="country">Spain</span>) is the data controller for personal data related to its apps, its games and this website. In this text, "we" means <span data-v="studio">the studio</span> and "the App" means any of our apps or games.</p>
-              <p>For any privacy matter, write to <span data-v="email">our contact email</span>.</p>
-            </div>
-          </section>
-
-          <!-- 2 -->
-          <section id="summary">
-            <h2><span lang="es">Resumen</span><span lang="en">Summary</span></h2>
-            <div lang="es">
-              <ul>
-                <li>No pedimos tu nombre, tu correo ni tu ubicación exacta para usar la Aplicación.</li>
-                <li data-unless="accounts">No hay cuentas de usuario. Tu progreso se guarda en tu dispositivo.</li>
-                <li data-if="ads">Los anuncios los sirve Unity Ads, que trata identificadores del dispositivo. En iPhone y iPad, el seguimiento solo se activa si lo permites.</li>
-                <li data-unless="ads">Esta Aplicación no muestra anuncios ni incluye SDK publicitarios.</li>
-                <li data-if="iap">Los pagos los gestionan Apple o Google. Nunca vemos los datos de tu tarjeta.</li>
-                <li data-unless="iap">Esta Aplicación no tiene compras integradas.</li>
-                <li>No vendemos datos personales.</li>
-              </ul>
-            </div>
-            <div lang="en">
-              <ul>
-                <li>We do not ask for your name, email or precise location to use the App.</li>
-                <li data-unless="accounts">There are no user accounts. Your progress is stored on your device.</li>
-                <li data-if="ads">Ads are served by Unity Ads, which processes device identifiers. On iPhone and iPad, tracking is only enabled if you allow it.</li>
-                <li data-unless="ads">This App shows no ads and includes no advertising SDKs.</li>
-                <li data-if="iap">Payments are handled by Apple or Google. We never see your card details.</li>
-                <li data-unless="iap">This App has no in-app purchases.</li>
-                <li>We do not sell personal data.</li>
-              </ul>
-            </div>
-          </section>
-
-          <!-- 3 -->
-          <section id="data">
-            <h2><span lang="es">Datos que se tratan</span><span lang="en">Data that is processed</span></h2>
-            <div lang="es">
-              <h3>Datos guardados en tu dispositivo</h3>
-              <p>La Aplicación guarda en tu dispositivo el progreso, los ajustes (idioma, sonido, vibración) y, si las hay, las compras ya desbloqueadas. Estos datos no salen del dispositivo y nosotros no tenemos acceso a ellos. Se borran al desinstalar la Aplicación o al borrar sus datos desde los ajustes del sistema.</p>
-              <p>Si tienes activada la copia de seguridad de iCloud o de Google, tu sistema puede incluir estos datos en ella. Esa copia la gestionan Apple o Google según sus propias políticas.</p>
-
-              <div data-if="accounts">
-                <h3>Datos de tu cuenta</h3>
-                <p>Si creas una cuenta o activas el guardado en la nube, tratamos el identificador de la cuenta, los datos que facilites al registrarte y el progreso asociado, con el único fin de sincronizarlo entre tus dispositivos.</p>
-              </div>
-
-              <div data-if="analytics">
-                <h3>Estadísticas e informes de fallos</h3>
-                <p>La Aplicación puede enviar datos técnicos sobre su uso y sus errores: modelo de dispositivo, versión del sistema, versión de la Aplicación, idioma, país aproximado, eventos de la partida (por ejemplo, nivel completado) e informes de fallos. Estos datos se asocian a un identificador aleatorio de la instalación y no a tu identidad. Los usamos para corregir errores y equilibrar el juego.</p>
-              </div>
-              <p data-unless="analytics">Esta Aplicación no envía estadísticas de uso ni informes de fallos a nuestros servidores ni a los de terceros.</p>
-
-              <h3>Datos que nos envías al contactar</h3>
-              <p>Si nos escribes, tratamos tu dirección de correo y el contenido del mensaje para poder responderte.</p>
-
-              <h3>Datos que no recogemos</h3>
-              <p>No recogemos contactos, fotos, micrófono, ubicación precisa, datos de salud ni datos financieros. La Aplicación no pide permisos que no necesite para funcionar.</p>
-            </div>
-            <div lang="en">
-              <h3>Data stored on your device</h3>
-              <p>The App stores your progress, your settings (language, sound, vibration) and any purchases already unlocked on your device. This data does not leave the device and we have no access to it. It is deleted when you uninstall the App or clear its data in your system settings.</p>
-              <p>If iCloud or Google backup is enabled, your system may include this data in its backup. That backup is managed by Apple or Google under their own policies.</p>
-
-              <div data-if="accounts">
-                <h3>Account data</h3>
-                <p>If you create an account or enable cloud saves, we process the account identifier, the details you provide when registering and the associated progress, solely to sync it across your devices.</p>
-              </div>
-
-              <div data-if="analytics">
-                <h3>Analytics and crash reports</h3>
-                <p>The App may send technical data about its use and errors: device model, system version, App version, language, approximate country, gameplay events (for example, level completed) and crash reports. This data is linked to a random installation identifier, not to your identity. We use it to fix bugs and balance the game.</p>
-              </div>
-              <p data-unless="analytics">This App sends no usage statistics or crash reports to our servers or to third parties.</p>
-
-              <h3>Data you send when contacting us</h3>
-              <p>If you write to us, we process your email address and the content of your message in order to reply.</p>
-
-              <h3>Data we do not collect</h3>
-              <p>We do not collect contacts, photos, microphone input, precise location, health data or financial data. The App requests no permissions beyond those it needs to work.</p>
-            </div>
-          </section>
-
-          <!-- 4 -->
-          <section id="ads" data-if="ads">
-            <h2><span lang="es">Publicidad (Unity Ads)</span><span lang="en">Advertising (Unity Ads)</span></h2>
-            <div lang="es">
-              <p>Las Aplicaciones con anuncios utilizan <strong>Unity Ads</strong>, un servicio de Unity Technologies. Al mostrar un anuncio, el SDK de Unity puede tratar:</p>
-              <ul>
-                <li>el identificador publicitario del dispositivo (IDFA en iOS, si lo autorizas, o ID de publicidad en Android);</li>
-                <li>la dirección IP y, a partir de ella, el país o la región aproximados;</li>
-                <li>datos del dispositivo: modelo, sistema operativo, idioma, operador y tipo de conexión;</li>
-                <li>la interacción con los anuncios: cuáles se muestran, si se ven enteros y si se pulsan.</li>
-              </ul>
-              <p>Unity usa estos datos para servir y medir los anuncios, limitar su repetición, prevenir el fraude y, si lo aceptas, personalizarlos. Unity actúa como responsable independiente de ese tratamiento. Puedes consultar su <a href="https://unity.com/legal/privacy-policy" rel="noopener">política de privacidad</a>.</p>
-              <h3>Tu elección</h3>
-              <ul>
-                <li><strong>Consentimiento.</strong> En el Espacio Económico Europeo, el Reino Unido y Suiza, los anuncios personalizados solo se muestran si los aceptas en el aviso que aparece al abrir la Aplicación. Si no aceptas, verás anuncios no personalizados.</li>
-                <li><strong>Cambiar de opinión.</strong> Puedes modificar tu elección en los ajustes de la Aplicación o pulsando el icono de información que aparece en los anuncios de Unity.</li>
-                <li><strong>Android.</strong> Puedes restablecer o eliminar tu ID de publicidad en Ajustes &gt; Privacidad &gt; Anuncios.</li>
-                <li><strong>iOS.</strong> Consulta el apartado siguiente.</li>
-              </ul>
-              <p>Los anuncios necesitan conexión a internet. Sin conexión no se muestran y no se envía ningún dato publicitario.</p>
-            </div>
-            <div lang="en">
-              <p>Apps with ads use <strong>Unity Ads</strong>, a service from Unity Technologies. When an ad is shown, the Unity SDK may process:</p>
-              <ul>
-                <li>the device advertising identifier (IDFA on iOS, if you allow it, or Advertising ID on Android);</li>
-                <li>the IP address and, derived from it, the approximate country or region;</li>
-                <li>device data: model, operating system, language, carrier and connection type;</li>
-                <li>interaction with ads: which ones are shown, whether they are watched in full and whether they are tapped.</li>
-              </ul>
-              <p>Unity uses this data to serve and measure ads, cap how often they repeat, prevent fraud and, if you agree, personalise them. Unity acts as an independent controller for that processing. You can read its <a href="https://unity.com/legal/privacy-policy" rel="noopener">privacy policy</a>.</p>
-              <h3>Your choice</h3>
-              <ul>
-                <li><strong>Consent.</strong> In the European Economic Area, the United Kingdom and Switzerland, personalised ads are only shown if you accept them in the notice displayed when you open the App. If you decline, you will see non-personalised ads.</li>
-                <li><strong>Changing your mind.</strong> You can change your choice in the App's settings or by tapping the information icon shown on Unity ads.</li>
-                <li><strong>Android.</strong> You can reset or delete your Advertising ID in Settings &gt; Privacy &gt; Ads.</li>
-                <li><strong>iOS.</strong> See the next section.</li>
-              </ul>
-              <p>Ads need an internet connection. Offline, no ads are shown and no advertising data is sent.</p>
-            </div>
-          </section>
-
-          <!-- 5 -->
-          <section id="att" data-if="ads">
-            <h2><span lang="es">Seguimiento en iOS (ATT)</span><span lang="en">Tracking on iOS (ATT)</span></h2>
-            <div lang="es">
-              <p>En iPhone y iPad aplicamos la Transparencia en el Seguimiento de Apps (App Tracking Transparency) de Apple. Antes de acceder al identificador publicitario (IDFA), la Aplicación muestra el aviso del sistema que te pregunta si permites el seguimiento.</p>
-              <ul>
-                <li>Si eliges <strong>Permitir</strong>, Unity Ads puede usar el IDFA para mostrarte anuncios más relevantes y medir su resultado.</li>
-                <li>Si eliges <strong>Pedir a la app que no rastree</strong>, no se accede al IDFA y no se te rastrea entre aplicaciones y sitios web de otras empresas. Seguirás viendo anuncios, pero no personalizados.</li>
-              </ul>
-              <p>La Aplicación funciona igual con cualquiera de las dos opciones. Puedes cambiar tu decisión cuando quieras en Ajustes &gt; Privacidad y seguridad &gt; Rastreo.</p>
-            </div>
-            <div lang="en">
-              <p>On iPhone and iPad we follow Apple's App Tracking Transparency. Before accessing the advertising identifier (IDFA), the App shows the system prompt asking whether you allow tracking.</p>
-              <ul>
-                <li>If you choose <strong>Allow</strong>, Unity Ads may use the IDFA to show you more relevant ads and measure their results.</li>
-                <li>If you choose <strong>Ask App Not to Track</strong>, the IDFA is not accessed and you are not tracked across other companies' apps and websites. You will still see ads, but they will not be personalised.</li>
-              </ul>
-              <p>The App works the same with either option. You can change your decision at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
-            </div>
-          </section>
-
-          <!-- 6 -->
-          <section id="purchases" data-if="iap">
-            <h2><span lang="es">Compras integradas</span><span lang="en">In-app purchases</span></h2>
-            <div lang="es">
-              <p>Las compras se realizan a través del App Store de Apple o de Google Play. Ellos tramitan el pago y tratan tus datos de facturación según sus propias políticas (<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a>). Nosotros no recibimos ni almacenamos el número de tu tarjeta ni otros datos de pago.</p>
-              <p>La Aplicación recibe de la tienda la confirmación de la compra (producto, fecha e identificador de la transacción) para entregarte lo comprado y permitirte restaurarlo.</p>
-            </div>
-            <div lang="en">
-              <p>Purchases are made through Apple's App Store or Google Play. They process the payment and handle your billing details under their own policies (<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a>). We do not receive or store your card number or any other payment details.</p>
-              <p>The App receives the purchase confirmation from the store (product, date and transaction identifier) in order to deliver what you bought and let you restore it.</p>
-            </div>
-          </section>
-
-          <!-- 7 -->
-          <section id="offline" data-if="offline">
-            <h2><span lang="es">Uso sin conexión</span><span lang="en">Offline use</span></h2>
-            <div lang="es">
-              <p>La Aplicación se puede usar sin conexión a internet. En ese estado no envía ni recibe ningún dato.</p>
-              <p data-if="ads">Los anuncios y sus recompensas necesitan conexión.</p>
-              <p data-if="iap">Comprar o restaurar compras necesita conexión con la tienda.</p>
-            </div>
-            <div lang="en">
-              <p>The App can be used without an internet connection. In that state it neither sends nor receives any data.</p>
-              <p data-if="ads">Ads and their rewards need a connection.</p>
-              <p data-if="iap">Buying or restoring purchases needs a connection to the store.</p>
-            </div>
-          </section>
-
-          <!-- 8 -->
-          <section id="legal-basis">
-            <h2><span lang="es">Finalidades y bases legales (RGPD)</span><span lang="en">Purposes and legal bases (GDPR)</span></h2>
-            <div class="table-wrap" lang="es">
-              <table>
-                <thead><tr><th>Finalidad</th><th>Base legal</th></tr></thead>
-                <tbody>
-                  <tr><td>Hacer funcionar la Aplicación y guardar tu progreso</td><td>Ejecución del contrato (art. 6.1.b)</td></tr>
-                  <tr data-if="iap"><td>Entregar y restaurar compras</td><td>Ejecución del contrato (art. 6.1.b)</td></tr>
-                  <tr data-if="ads"><td>Anuncios personalizados y acceso al identificador publicitario</td><td>Tu consentimiento (art. 6.1.a), que puedes retirar cuando quieras</td></tr>
-                  <tr data-if="ads"><td>Anuncios no personalizados, medición básica y prevención del fraude</td><td>Interés legítimo (art. 6.1.f)</td></tr>
-                  <tr data-if="analytics"><td>Estadísticas e informes de fallos</td><td>Interés legítimo en mantener y mejorar la Aplicación (art. 6.1.f) o tu consentimiento, cuando la ley lo exija</td></tr>
-                  <tr data-if="accounts"><td>Gestionar tu cuenta y el guardado en la nube</td><td>Ejecución del contrato (art. 6.1.b)</td></tr>
-                  <tr><td>Responder a tus mensajes de soporte</td><td>Interés legítimo en atenderte (art. 6.1.f)</td></tr>
-                  <tr><td>Cumplir obligaciones legales</td><td>Obligación legal (art. 6.1.c)</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="table-wrap" lang="en">
-              <table>
-                <thead><tr><th>Purpose</th><th>Legal basis</th></tr></thead>
-                <tbody>
-                  <tr><td>Running the App and saving your progress</td><td>Performance of the contract (Art. 6(1)(b))</td></tr>
-                  <tr data-if="iap"><td>Delivering and restoring purchases</td><td>Performance of the contract (Art. 6(1)(b))</td></tr>
-                  <tr data-if="ads"><td>Personalised ads and access to the advertising identifier</td><td>Your consent (Art. 6(1)(a)), which you can withdraw at any time</td></tr>
-                  <tr data-if="ads"><td>Non-personalised ads, basic measurement and fraud prevention</td><td>Legitimate interest (Art. 6(1)(f))</td></tr>
-                  <tr data-if="analytics"><td>Analytics and crash reports</td><td>Legitimate interest in maintaining and improving the App (Art. 6(1)(f)), or your consent where the law requires it</td></tr>
-                  <tr data-if="accounts"><td>Managing your account and cloud saves</td><td>Performance of the contract (Art. 6(1)(b))</td></tr>
-                  <tr><td>Replying to your support messages</td><td>Legitimate interest in helping you (Art. 6(1)(f))</td></tr>
-                  <tr><td>Complying with legal obligations</td><td>Legal obligation (Art. 6(1)(c))</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </section>
-
-          <!-- 9 -->
-          <section id="sharing">
-            <h2><span lang="es">Con quién se comparten los datos</span><span lang="en">Who data is shared with</span></h2>
-            <div lang="es">
-              <p>No vendemos datos personales. Solo intervienen estos terceros, cada uno en su función:</p>
-              <ul>
-                <li><strong>Apple y Google</strong>, como tiendas de aplicaciones: distribución, pagos y sus propias estadísticas de descarga.</li>
-                <li data-if="ads"><strong>Unity Technologies</strong>, para la publicidad descrita arriba, y las redes y anunciantes con los que trabaja.</li>
-                <li data-if="analytics"><strong>Proveedores de estadísticas y diagnóstico</strong> (por ejemplo, Unity), que tratan los datos técnicos por nuestra cuenta.</li>
-                <li><strong>Nuestro proveedor de correo</strong>, cuando nos escribes.</li>
-                <li><strong>Autoridades</strong>, cuando la ley nos obligue.</li>
-              </ul>
-              <h3>Transferencias internacionales</h3>
-              <p>Algunos de estos proveedores están en Estados Unidos u otros países fuera del Espacio Económico Europeo. En esos casos, las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo de la Comisión Europea.</p>
-            </div>
-            <div lang="en">
-              <p>We do not sell personal data. Only these third parties are involved, each in its own role:</p>
-              <ul>
-                <li><strong>Apple and Google</strong>, as app stores: distribution, payments and their own download statistics.</li>
-                <li data-if="ads"><strong>Unity Technologies</strong>, for the advertising described above, and the networks and advertisers it works with.</li>
-                <li data-if="analytics"><strong>Analytics and diagnostics providers</strong> (for example, Unity), which process technical data on our behalf.</li>
-                <li><strong>Our email provider</strong>, when you write to us.</li>
-                <li><strong>Authorities</strong>, when the law requires it.</li>
-              </ul>
-              <h3>International transfers</h3>
-              <p>Some of these providers are located in the United States or other countries outside the European Economic Area. In those cases, transfers rely on the EU-U.S. Data Privacy Framework or on the European Commission's standard contractual clauses.</p>
-            </div>
-          </section>
-
-          <!-- 10 -->
-          <section id="retention">
-            <h2><span lang="es">Cuánto tiempo se conservan</span><span lang="en">How long data is kept</span></h2>
-            <div lang="es">
-              <ul>
-                <li><strong>Datos en tu dispositivo:</strong> hasta que desinstales la Aplicación o borres sus datos.</li>
-                <li><strong>Mensajes de soporte:</strong> el tiempo necesario para resolver tu consulta y, como máximo, dos años después.</li>
-                <li data-if="ads"><strong>Datos publicitarios:</strong> los conserva Unity durante los plazos que indica su política.</li>
-                <li data-if="analytics"><strong>Estadísticas e informes de fallos:</strong> un máximo de 24 meses.</li>
-                <li data-if="accounts"><strong>Datos de la cuenta:</strong> mientras la cuenta exista. Se eliminan al borrarla.</li>
-              </ul>
-            </div>
-            <div lang="en">
-              <ul>
-                <li><strong>Data on your device:</strong> until you uninstall the App or clear its data.</li>
-                <li><strong>Support messages:</strong> as long as needed to resolve your enquiry and no more than two years afterwards.</li>
-                <li data-if="ads"><strong>Advertising data:</strong> kept by Unity for the periods stated in its policy.</li>
-                <li data-if="analytics"><strong>Analytics and crash reports:</strong> no more than 24 months.</li>
-                <li data-if="accounts"><strong>Account data:</strong> for as long as the account exists. It is erased when you delete the account.</li>
-              </ul>
-            </div>
-          </section>
-
-          <!-- 11 -->
-          <section id="rights">
-            <h2><span lang="es">Tus derechos</span><span lang="en">Your rights</span></h2>
-            <div lang="es">
-              <p>Puedes ejercer los derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar tu consentimiento en cualquier momento. Escribe a <span data-v="email">nuestro correo de contacto</span> e indica la aplicación a la que te refieres. Responderemos en el plazo máximo de un mes.</p>
-              <p>Como no asociamos los datos a tu nombre, quizá te pidamos algún dato adicional para localizar la información, por ejemplo el identificador publicitario de tu dispositivo.</p>
-              <p>Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la autoridad de protección de datos de tu país. En España es la <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
-              <h3>Eliminar tus datos</h3>
-              <p>Los datos locales se eliminan al desinstalar la Aplicación. Para pedir que borremos cualquier otro dato, sigue los pasos de la <a href="support.html#delete-data" data-keep-app>página de soporte</a>.</p>
-              <h3>Residentes en California y otros estados de EE. UU.</h3>
-              <p>No vendemos datos personales a cambio de dinero. <span data-if="ads">El uso de identificadores para anuncios personalizados puede considerarse «compartir» según la ley de California. Puedes excluirte rechazando el seguimiento o los anuncios personalizados como se explica arriba.</span> No discriminamos a nadie por ejercer sus derechos.</p>
-            </div>
-            <div lang="en">
-              <p>You can exercise your rights of access, rectification, erasure, objection, restriction of processing and portability, and withdraw your consent at any time. Write to <span data-v="email">our contact email</span> and tell us which app you mean. We will reply within one month at most.</p>
-              <p>Because we do not link data to your name, we may ask for an extra detail to locate the information, such as your device's advertising identifier.</p>
-              <p>If you believe we have not handled your request properly, you can complain to the data protection authority in your country. In Spain this is the <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
-              <h3>Deleting your data</h3>
-              <p>Local data is removed when you uninstall the App. To ask us to erase any other data, follow the steps on the <a href="support.html#delete-data" data-keep-app>support page</a>.</p>
-              <h3>Residents of California and other U.S. states</h3>
-              <p>We do not sell personal data for money. <span data-if="ads">Using identifiers for personalised ads may count as "sharing" under California law. You can opt out by declining tracking or personalised ads as explained above.</span> We do not discriminate against anyone for exercising their rights.</p>
-            </div>
-          </section>
-
-          <!-- 12 -->
-          <section id="children">
-            <h2><span lang="es">Menores</span><span lang="en">Children</span></h2>
-            <div lang="es">
-              <p>Nuestras Aplicaciones están pensadas para el público general y no se dirigen específicamente a menores. No recogemos a sabiendas datos personales de menores de 14 años, o de la edad que fije la ley de tu país, sin el consentimiento de sus padres o tutores.</p>
-              <p data-if="ads">Cuando sabemos que un usuario es menor, o cuando la tienda nos lo indica, pedimos a Unity Ads que sirva solo anuncios no personalizados y aptos para su edad.</p>
-              <p>Si crees que un menor nos ha facilitado datos, escríbenos y los eliminaremos.</p>
-            </div>
-            <div lang="en">
-              <p>Our Apps are intended for a general audience and are not specifically directed at children. We do not knowingly collect personal data from children under 13, or under the age set by the law of your country (14 in Spain), without the consent of their parents or guardians.</p>
-              <p data-if="ads">When we know a user is a child, or when the store tells us so, we ask Unity Ads to serve only non-personalised, age-appropriate ads.</p>
-              <p>If you believe a child has given us data, write to us and we will delete it.</p>
-            </div>
-          </section>
-
-          <!-- 13 -->
-          <section id="security">
-            <h2><span lang="es">Seguridad</span><span lang="en">Security</span></h2>
-            <div lang="es">
-              <p>Reducimos el riesgo recogiendo los menos datos posibles. Las comunicaciones de la Aplicación con servicios externos viajan cifradas. Ningún sistema es infalible, pero si detectamos una brecha que te afecte, te avisaremos y lo comunicaremos a la autoridad competente cuando la ley lo exija.</p>
-            </div>
-            <div lang="en">
-              <p>We reduce risk by collecting as little data as possible. The App's communications with external services are encrypted in transit. No system is infallible, but if we detect a breach that affects you, we will let you know and notify the competent authority where the law requires it.</p>
-            </div>
-          </section>
-
-          <!-- 14 -->
-          <section id="website">
-            <h2><span lang="es">Este sitio web</span><span lang="en">This website</span></h2>
-            <div lang="es">
-              <p>Este sitio es estático y no usa cookies, publicidad ni herramientas de analítica. Solo guarda en tu navegador el idioma que eliges, para recordarlo en la siguiente visita.</p>
-              <p>Está alojado en GitHub Pages. Como cualquier servidor web, GitHub registra datos técnicos de las visitas, como la dirección IP, por motivos de seguridad. Puedes consultar la <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaración de privacidad de GitHub</a>.</p>
-            </div>
-            <div lang="en">
-              <p>This site is static and uses no cookies, advertising or analytics tools. It only stores the language you choose in your browser, to remember it on your next visit.</p>
-              <p>It is hosted on GitHub Pages. Like any web server, GitHub logs technical data about visits, such as the IP address, for security reasons. You can read the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</p>
-            </div>
-          </section>
-
-          <!-- 15 -->
-          <section id="changes">
-            <h2><span lang="es">Cambios y contacto</span><span lang="en">Changes and contact</span></h2>
-            <div lang="es">
-              <p>Podemos actualizar esta política cuando cambien nuestras Aplicaciones o la ley. Publicaremos la nueva versión en esta página con su fecha. Si el cambio es importante, también avisaremos dentro de la Aplicación.</p>
-              <p>Contacto: <span data-v="email">nuestro correo de contacto</span>.</p>
-            </div>
-            <div lang="en">
-              <p>We may update this policy when our Apps or the law change. We will publish the new version on this page with its date. If the change is significant, we will also give notice inside the App.</p>
-              <p>Contact: <span data-v="email">our contact email</span>.</p>
-            </div>
-          </section>
-        </article>
+    <!-- 1 -->
+    <section id="who">
+      <h2><span lang="es">Quiénes somos</span><span lang="en">Who we are</span></h2>
+      <div lang="es">
+        <p><strong data-v="developer">El desarrollador</strong> (<span data-v="country">España</span>) es el responsable del tratamiento de los datos personales relacionados con el juego <span data-v="game">Cozy Tidy</span> («la Aplicación») y con este sitio web.</p>
+        <p>Para cualquier asunto de privacidad, escribe a <span data-v="email">nuestro correo de contacto</span>.</p>
       </div>
-    </div>
+      <div lang="en">
+        <p><strong data-v="developer">The developer</strong> (<span data-v="country">Spain</span>) is the data controller for personal data related to the game <span data-v="game">Cozy Tidy</span> ("the App") and to this website.</p>
+        <p>For any privacy matter, write to <span data-v="email">our contact email</span>.</p>
+      </div>
+    </section>
+
+    <!-- 2 -->
+    <section id="summary">
+      <h2><span lang="es">Resumen</span><span lang="en">Summary</span></h2>
+      <div lang="es">
+        <ul>
+          <li>No pedimos tu nombre, tu correo ni tu ubicación exacta para usar la Aplicación.</li>
+          <li data-unless="accounts">No hay cuentas de usuario. Tu progreso se guarda en tu dispositivo.</li>
+          <li data-if="ads">Los anuncios los sirve Unity Ads, que trata identificadores del dispositivo. En iPhone y iPad, el seguimiento solo se activa si lo permites.</li>
+          <li data-unless="ads">Esta Aplicación no muestra anuncios ni incluye SDK publicitarios.</li>
+          <li data-if="iap">Los pagos los gestionan Apple o Google. Nunca vemos los datos de tu tarjeta.</li>
+          <li data-unless="iap">Esta Aplicación no tiene compras integradas.</li>
+          <li>No vendemos datos personales.</li>
+        </ul>
+      </div>
+      <div lang="en">
+        <ul>
+          <li>We do not ask for your name, email or precise location to use the App.</li>
+          <li data-unless="accounts">There are no user accounts. Your progress is stored on your device.</li>
+          <li data-if="ads">Ads are served by Unity Ads, which processes device identifiers. On iPhone and iPad, tracking is only enabled if you allow it.</li>
+          <li data-unless="ads">This App shows no ads and includes no advertising SDKs.</li>
+          <li data-if="iap">Payments are handled by Apple or Google. We never see your card details.</li>
+          <li data-unless="iap">This App has no in-app purchases.</li>
+          <li>We do not sell personal data.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 -->
+    <section id="data">
+      <h2><span lang="es">Datos que se tratan</span><span lang="en">Data that is processed</span></h2>
+      <div lang="es">
+        <h3>Datos guardados en tu dispositivo</h3>
+        <p>La Aplicación guarda en tu dispositivo el progreso y los ajustes (idioma, sonido, vibración)<span data-if="iap">, además de las compras ya desbloqueadas</span>. Estos datos no salen del dispositivo y nosotros no tenemos acceso a ellos. Se borran al desinstalar la Aplicación o al borrar sus datos desde los ajustes del sistema.</p>
+        <p>Si tienes activada la copia de seguridad de iCloud o de Google, tu sistema puede incluir estos datos en ella. Esa copia la gestionan Apple o Google según sus propias políticas.</p>
+
+        <div data-if="accounts">
+          <h3>Datos de tu cuenta</h3>
+          <p>Si creas una cuenta o activas el guardado en la nube, tratamos el identificador de la cuenta, los datos que facilites al registrarte y el progreso asociado, con el único fin de sincronizarlo entre tus dispositivos.</p>
+        </div>
+
+        <div data-if="analytics">
+          <h3>Estadísticas e informes de fallos</h3>
+          <p>La Aplicación puede enviar datos técnicos sobre su uso y sus errores: modelo de dispositivo, versión del sistema, versión de la Aplicación, idioma, país aproximado, eventos de la partida (por ejemplo, nivel completado) e informes de fallos. Estos datos se asocian a un identificador aleatorio de la instalación y no a tu identidad. Los usamos para corregir errores y equilibrar el juego.</p>
+        </div>
+        <p data-unless="analytics">Esta Aplicación no envía estadísticas de uso ni informes de fallos a nuestros servidores ni a los de terceros.</p>
+
+        <h3>Datos que nos envías al contactar</h3>
+        <p>Si nos escribes, tratamos tu dirección de correo y el contenido del mensaje para poder responderte.</p>
+
+        <h3>Datos que no recogemos</h3>
+        <p>No recogemos contactos, fotos, micrófono, ubicación precisa, datos de salud ni datos financieros. La Aplicación no pide permisos que no necesite para funcionar.</p>
+      </div>
+      <div lang="en">
+        <h3>Data stored on your device</h3>
+        <p>The App stores your progress and your settings (language, sound, vibration)<span data-if="iap">, plus any purchases already unlocked,</span> on your device. This data does not leave the device and we have no access to it. It is deleted when you uninstall the App or clear its data in your system settings.</p>
+        <p>If iCloud or Google backup is enabled, your system may include this data in its backup. That backup is managed by Apple or Google under their own policies.</p>
+
+        <div data-if="accounts">
+          <h3>Account data</h3>
+          <p>If you create an account or enable cloud saves, we process the account identifier, the details you provide when registering and the associated progress, solely to sync it across your devices.</p>
+        </div>
+
+        <div data-if="analytics">
+          <h3>Analytics and crash reports</h3>
+          <p>The App may send technical data about its use and errors: device model, system version, App version, language, approximate country, gameplay events (for example, level completed) and crash reports. This data is linked to a random installation identifier, not to your identity. We use it to fix bugs and balance the game.</p>
+        </div>
+        <p data-unless="analytics">This App sends no usage statistics or crash reports to our servers or to third parties.</p>
+
+        <h3>Data you send when contacting us</h3>
+        <p>If you write to us, we process your email address and the content of your message in order to reply.</p>
+
+        <h3>Data we do not collect</h3>
+        <p>We do not collect contacts, photos, microphone input, precise location, health data or financial data. The App requests no permissions beyond those it needs to work.</p>
+      </div>
+    </section>
+
+    <!-- 4 -->
+    <section id="ads" data-if="ads">
+      <h2><span lang="es">Publicidad (Unity Ads)</span><span lang="en">Advertising (Unity Ads)</span></h2>
+      <div lang="es">
+        <p>La Aplicación utiliza <strong>Unity Ads</strong>, un servicio de Unity Technologies. Al mostrar un anuncio, el SDK de Unity puede tratar:</p>
+        <ul>
+          <li>el identificador publicitario del dispositivo (IDFA en iOS, si lo autorizas, o ID de publicidad en Android);</li>
+          <li>la dirección IP y, a partir de ella, el país o la región aproximados;</li>
+          <li>datos del dispositivo: modelo, sistema operativo, idioma, operador y tipo de conexión;</li>
+          <li>la interacción con los anuncios: cuáles se muestran, si se ven enteros y si se pulsan.</li>
+        </ul>
+        <p>Unity usa estos datos para servir y medir los anuncios, limitar su repetición, prevenir el fraude y, si lo aceptas, personalizarlos. Unity actúa como responsable independiente de ese tratamiento. Puedes consultar su <a href="https://unity.com/legal/privacy-policy" rel="noopener">política de privacidad</a>.</p>
+        <h3>Tu elección</h3>
+        <ul>
+          <li><strong>Consentimiento.</strong> En el Espacio Económico Europeo, el Reino Unido y Suiza, los anuncios personalizados solo se muestran si los aceptas en el aviso que aparece al abrir la Aplicación. Si no aceptas, verás anuncios no personalizados.</li>
+          <li><strong>Cambiar de opinión.</strong> Puedes modificar tu elección en los ajustes de la Aplicación o pulsando el icono de información que aparece en los anuncios de Unity.</li>
+          <li><strong>Android.</strong> Puedes restablecer o eliminar tu ID de publicidad en Ajustes &gt; Privacidad &gt; Anuncios.</li>
+          <li><strong>iOS.</strong> Consulta el apartado siguiente.</li>
+        </ul>
+        <p>Los anuncios necesitan conexión a internet. Sin conexión no se muestran y no se envía ningún dato publicitario.</p>
+      </div>
+      <div lang="en">
+        <p>The App uses <strong>Unity Ads</strong>, a service from Unity Technologies. When an ad is shown, the Unity SDK may process:</p>
+        <ul>
+          <li>the device advertising identifier (IDFA on iOS, if you allow it, or Advertising ID on Android);</li>
+          <li>the IP address and, derived from it, the approximate country or region;</li>
+          <li>device data: model, operating system, language, carrier and connection type;</li>
+          <li>interaction with ads: which ones are shown, whether they are watched in full and whether they are tapped.</li>
+        </ul>
+        <p>Unity uses this data to serve and measure ads, cap how often they repeat, prevent fraud and, if you agree, personalise them. Unity acts as an independent controller for that processing. You can read its <a href="https://unity.com/legal/privacy-policy" rel="noopener">privacy policy</a>.</p>
+        <h3>Your choice</h3>
+        <ul>
+          <li><strong>Consent.</strong> In the European Economic Area, the United Kingdom and Switzerland, personalised ads are only shown if you accept them in the notice displayed when you open the App. If you decline, you will see non-personalised ads.</li>
+          <li><strong>Changing your mind.</strong> You can change your choice in the App's settings or by tapping the information icon shown on Unity ads.</li>
+          <li><strong>Android.</strong> You can reset or delete your Advertising ID in Settings &gt; Privacy &gt; Ads.</li>
+          <li><strong>iOS.</strong> See the next section.</li>
+        </ul>
+        <p>Ads need an internet connection. Offline, no ads are shown and no advertising data is sent.</p>
+      </div>
+    </section>
+
+    <!-- 5 -->
+    <section id="att" data-if="ads">
+      <h2><span lang="es">Seguimiento en iOS (ATT)</span><span lang="en">Tracking on iOS (ATT)</span></h2>
+      <div lang="es">
+        <p>En iPhone y iPad aplicamos la Transparencia en el Seguimiento de Apps (App Tracking Transparency) de Apple. Antes de acceder al identificador publicitario (IDFA), la Aplicación muestra el aviso del sistema que te pregunta si permites el seguimiento.</p>
+        <ul>
+          <li>Si eliges <strong>Permitir</strong>, Unity Ads puede usar el IDFA para mostrarte anuncios más relevantes y medir su resultado.</li>
+          <li>Si eliges <strong>Pedir a la app que no rastree</strong>, no se accede al IDFA y no se te rastrea entre aplicaciones y sitios web de otras empresas. Seguirás viendo anuncios, pero no personalizados.</li>
+        </ul>
+        <p>La Aplicación funciona igual con cualquiera de las dos opciones. Puedes cambiar tu decisión cuando quieras en Ajustes &gt; Privacidad y seguridad &gt; Rastreo.</p>
+      </div>
+      <div lang="en">
+        <p>On iPhone and iPad we follow Apple's App Tracking Transparency. Before accessing the advertising identifier (IDFA), the App shows the system prompt asking whether you allow tracking.</p>
+        <ul>
+          <li>If you choose <strong>Allow</strong>, Unity Ads may use the IDFA to show you more relevant ads and measure their results.</li>
+          <li>If you choose <strong>Ask App Not to Track</strong>, the IDFA is not accessed and you are not tracked across other companies' apps and websites. You will still see ads, but they will not be personalised.</li>
+        </ul>
+        <p>The App works the same with either option. You can change your decision at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
+      </div>
+    </section>
+
+    <!-- 6 -->
+    <section id="purchases" data-if="iap">
+      <h2><span lang="es">Compras integradas</span><span lang="en">In-app purchases</span></h2>
+      <div lang="es">
+        <p>Las compras se realizan a través del App Store de Apple o de Google Play. Ellos tramitan el pago y tratan tus datos de facturación según sus propias políticas (<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a>). Nosotros no recibimos ni almacenamos el número de tu tarjeta ni otros datos de pago.</p>
+        <p>La Aplicación recibe de la tienda la confirmación de la compra (producto, fecha e identificador de la transacción) para entregarte lo comprado y permitirte restaurarlo.</p>
+      </div>
+      <div lang="en">
+        <p>Purchases are made through Apple's App Store or Google Play. They process the payment and handle your billing details under their own policies (<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a>). We do not receive or store your card number or any other payment details.</p>
+        <p>The App receives the purchase confirmation from the store (product, date and transaction identifier) in order to deliver what you bought and let you restore it.</p>
+      </div>
+    </section>
+
+    <!-- 7 -->
+    <section id="offline" data-if="offline">
+      <h2><span lang="es">Uso sin conexión</span><span lang="en">Offline use</span></h2>
+      <div lang="es">
+        <p>La Aplicación se puede usar sin conexión a internet. En ese estado no envía ni recibe ningún dato.</p>
+        <p data-if="ads">Los anuncios y sus recompensas necesitan conexión.</p>
+        <p data-if="iap">Comprar o restaurar compras necesita conexión con la tienda.</p>
+      </div>
+      <div lang="en">
+        <p>The App can be used without an internet connection. In that state it neither sends nor receives any data.</p>
+        <p data-if="ads">Ads and their rewards need a connection.</p>
+        <p data-if="iap">Buying or restoring purchases needs a connection to the store.</p>
+      </div>
+    </section>
+
+    <!-- 8 -->
+    <section id="legal-basis">
+      <h2><span lang="es">Finalidades y bases legales (RGPD)</span><span lang="en">Purposes and legal bases (GDPR)</span></h2>
+      <div class="table-wrap" lang="es">
+        <table>
+          <thead><tr><th>Finalidad</th><th>Base legal</th></tr></thead>
+          <tbody>
+            <tr><td>Hacer funcionar la Aplicación y guardar tu progreso</td><td>Ejecución del contrato (art. 6.1.b)</td></tr>
+            <tr data-if="iap"><td>Entregar y restaurar compras</td><td>Ejecución del contrato (art. 6.1.b)</td></tr>
+            <tr data-if="ads"><td>Anuncios personalizados y acceso al identificador publicitario</td><td>Tu consentimiento (art. 6.1.a), que puedes retirar cuando quieras</td></tr>
+            <tr data-if="ads"><td>Anuncios no personalizados, medición básica y prevención del fraude</td><td>Interés legítimo (art. 6.1.f)</td></tr>
+            <tr data-if="analytics"><td>Estadísticas e informes de fallos</td><td>Interés legítimo en mantener y mejorar la Aplicación (art. 6.1.f) o tu consentimiento, cuando la ley lo exija</td></tr>
+            <tr data-if="accounts"><td>Gestionar tu cuenta y el guardado en la nube</td><td>Ejecución del contrato (art. 6.1.b)</td></tr>
+            <tr><td>Responder a tus mensajes de soporte</td><td>Interés legítimo en atenderte (art. 6.1.f)</td></tr>
+            <tr><td>Cumplir obligaciones legales</td><td>Obligación legal (art. 6.1.c)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrap" lang="en">
+        <table>
+          <thead><tr><th>Purpose</th><th>Legal basis</th></tr></thead>
+          <tbody>
+            <tr><td>Running the App and saving your progress</td><td>Performance of the contract (Art. 6(1)(b))</td></tr>
+            <tr data-if="iap"><td>Delivering and restoring purchases</td><td>Performance of the contract (Art. 6(1)(b))</td></tr>
+            <tr data-if="ads"><td>Personalised ads and access to the advertising identifier</td><td>Your consent (Art. 6(1)(a)), which you can withdraw at any time</td></tr>
+            <tr data-if="ads"><td>Non-personalised ads, basic measurement and fraud prevention</td><td>Legitimate interest (Art. 6(1)(f))</td></tr>
+            <tr data-if="analytics"><td>Analytics and crash reports</td><td>Legitimate interest in maintaining and improving the App (Art. 6(1)(f)), or your consent where the law requires it</td></tr>
+            <tr data-if="accounts"><td>Managing your account and cloud saves</td><td>Performance of the contract (Art. 6(1)(b))</td></tr>
+            <tr><td>Replying to your support messages</td><td>Legitimate interest in helping you (Art. 6(1)(f))</td></tr>
+            <tr><td>Complying with legal obligations</td><td>Legal obligation (Art. 6(1)(c))</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 9 -->
+    <section id="sharing">
+      <h2><span lang="es">Con quién se comparten los datos</span><span lang="en">Who data is shared with</span></h2>
+      <div lang="es">
+        <p>No vendemos datos personales. Solo intervienen estos terceros, cada uno en su función:</p>
+        <ul>
+          <li><strong>Apple y Google</strong>, como tiendas de aplicaciones: distribución, pagos y sus propias estadísticas de descarga.</li>
+          <li data-if="ads"><strong>Unity Technologies</strong>, para la publicidad descrita arriba, y las redes y anunciantes con los que trabaja.</li>
+          <li data-if="analytics"><strong>Proveedores de estadísticas y diagnóstico</strong> (por ejemplo, Unity), que tratan los datos técnicos por nuestra cuenta.</li>
+          <li><strong>Nuestro proveedor de correo</strong>, cuando nos escribes.</li>
+          <li><strong>Autoridades</strong>, cuando la ley nos obligue.</li>
+        </ul>
+        <h3>Transferencias internacionales</h3>
+        <p>Algunos de estos proveedores están en Estados Unidos u otros países fuera del Espacio Económico Europeo. En esos casos, las transferencias se amparan en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo de la Comisión Europea.</p>
+      </div>
+      <div lang="en">
+        <p>We do not sell personal data. Only these third parties are involved, each in its own role:</p>
+        <ul>
+          <li><strong>Apple and Google</strong>, as app stores: distribution, payments and their own download statistics.</li>
+          <li data-if="ads"><strong>Unity Technologies</strong>, for the advertising described above, and the networks and advertisers it works with.</li>
+          <li data-if="analytics"><strong>Analytics and diagnostics providers</strong> (for example, Unity), which process technical data on our behalf.</li>
+          <li><strong>Our email provider</strong>, when you write to us.</li>
+          <li><strong>Authorities</strong>, when the law requires it.</li>
+        </ul>
+        <h3>International transfers</h3>
+        <p>Some of these providers are located in the United States or other countries outside the European Economic Area. In those cases, transfers rely on the EU-U.S. Data Privacy Framework or on the European Commission's standard contractual clauses.</p>
+      </div>
+    </section>
+
+    <!-- 10 -->
+    <section id="retention">
+      <h2><span lang="es">Cuánto tiempo se conservan</span><span lang="en">How long data is kept</span></h2>
+      <div lang="es">
+        <ul>
+          <li><strong>Datos en tu dispositivo:</strong> hasta que desinstales la Aplicación o borres sus datos.</li>
+          <li><strong>Mensajes de soporte:</strong> el tiempo necesario para resolver tu consulta y, como máximo, dos años después.</li>
+          <li data-if="ads"><strong>Datos publicitarios:</strong> los conserva Unity durante los plazos que indica su política.</li>
+          <li data-if="analytics"><strong>Estadísticas e informes de fallos:</strong> un máximo de 24 meses.</li>
+          <li data-if="accounts"><strong>Datos de la cuenta:</strong> mientras la cuenta exista. Se eliminan al borrarla.</li>
+        </ul>
+      </div>
+      <div lang="en">
+        <ul>
+          <li><strong>Data on your device:</strong> until you uninstall the App or clear its data.</li>
+          <li><strong>Support messages:</strong> as long as needed to resolve your enquiry and no more than two years afterwards.</li>
+          <li data-if="ads"><strong>Advertising data:</strong> kept by Unity for the periods stated in its policy.</li>
+          <li data-if="analytics"><strong>Analytics and crash reports:</strong> no more than 24 months.</li>
+          <li data-if="accounts"><strong>Account data:</strong> for as long as the account exists. It is erased when you delete the account.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 11 -->
+    <section id="rights">
+      <h2><span lang="es">Tus derechos</span><span lang="en">Your rights</span></h2>
+      <div lang="es">
+        <p>Puedes ejercer los derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad, y retirar tu consentimiento en cualquier momento. Escribe a <span data-v="email">nuestro correo de contacto</span>. Responderemos en el plazo máximo de un mes.</p>
+        <p>Como no asociamos los datos a tu nombre, quizá te pidamos algún dato adicional para localizar la información, por ejemplo el identificador publicitario de tu dispositivo.</p>
+        <p>Si crees que no hemos atendido bien tu solicitud, puedes reclamar ante la autoridad de protección de datos de tu país. En España es la <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+        <h3>Eliminar tus datos</h3>
+        <p>Los datos locales se eliminan al desinstalar la Aplicación. Para pedir que borremos cualquier otro dato, sigue los pasos de la <a href="support.html#delete-data">página de soporte</a>.</p>
+        <h3>Residentes en California y otros estados de EE. UU.</h3>
+        <p>No vendemos datos personales a cambio de dinero. <span data-if="ads">El uso de identificadores para anuncios personalizados puede considerarse «compartir» según la ley de California. Puedes excluirte rechazando el seguimiento o los anuncios personalizados como se explica arriba.</span> No discriminamos a nadie por ejercer sus derechos.</p>
+      </div>
+      <div lang="en">
+        <p>You can exercise your rights of access, rectification, erasure, objection, restriction of processing and portability, and withdraw your consent at any time. Write to <span data-v="email">our contact email</span>. We will reply within one month at most.</p>
+        <p>Because we do not link data to your name, we may ask for an extra detail to locate the information, such as your device's advertising identifier.</p>
+        <p>If you believe we have not handled your request properly, you can complain to the data protection authority in your country. In Spain this is the <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+        <h3>Deleting your data</h3>
+        <p>Local data is removed when you uninstall the App. To ask us to erase any other data, follow the steps on the <a href="support.html#delete-data">support page</a>.</p>
+        <h3>Residents of California and other U.S. states</h3>
+        <p>We do not sell personal data for money. <span data-if="ads">Using identifiers for personalised ads may count as "sharing" under California law. You can opt out by declining tracking or personalised ads as explained above.</span> We do not discriminate against anyone for exercising their rights.</p>
+      </div>
+    </section>
+
+    <!-- 12 -->
+    <section id="children">
+      <h2><span lang="es">Menores</span><span lang="en">Children</span></h2>
+      <div lang="es">
+        <p>La Aplicación está pensada para el público general y no se dirige específicamente a menores. No recogemos a sabiendas datos personales de menores de 14 años, o de la edad que fije la ley de tu país, sin el consentimiento de sus padres o tutores.</p>
+        <p data-if="ads">Cuando sabemos que un usuario es menor, o cuando la tienda nos lo indica, pedimos a Unity Ads que sirva solo anuncios no personalizados y aptos para su edad.</p>
+        <p>Si crees que un menor nos ha facilitado datos, escríbenos y los eliminaremos.</p>
+      </div>
+      <div lang="en">
+        <p>The App is intended for a general audience and is not specifically directed at children. We do not knowingly collect personal data from children under 13, or under the age set by the law of your country (14 in Spain), without the consent of their parents or guardians.</p>
+        <p data-if="ads">When we know a user is a child, or when the store tells us so, we ask Unity Ads to serve only non-personalised, age-appropriate ads.</p>
+        <p>If you believe a child has given us data, write to us and we will delete it.</p>
+      </div>
+    </section>
+
+    <!-- 13 -->
+    <section id="security">
+      <h2><span lang="es">Seguridad</span><span lang="en">Security</span></h2>
+      <div lang="es">
+        <p>Reducimos el riesgo recogiendo los menos datos posibles. Las comunicaciones de la Aplicación con servicios externos viajan cifradas. Ningún sistema es infalible, pero si detectamos una brecha que te afecte, te avisaremos y lo comunicaremos a la autoridad competente cuando la ley lo exija.</p>
+      </div>
+      <div lang="en">
+        <p>We reduce risk by collecting as little data as possible. The App's communications with external services are encrypted in transit. No system is infallible, but if we detect a breach that affects you, we will let you know and notify the competent authority where the law requires it.</p>
+      </div>
+    </section>
+
+    <!-- 14 -->
+    <section id="website">
+      <h2><span lang="es">Este sitio web</span><span lang="en">This website</span></h2>
+      <div lang="es">
+        <p>Este sitio es estático y no usa cookies, publicidad ni herramientas de analítica. Solo guarda en tu navegador el idioma que eliges, para recordarlo en la siguiente visita.</p>
+        <p>Está alojado en GitHub Pages. Como cualquier servidor web, GitHub registra datos técnicos de las visitas, como la dirección IP, por motivos de seguridad. Puedes consultar la <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">declaración de privacidad de GitHub</a>.</p>
+      </div>
+      <div lang="en">
+        <p>This site is static and uses no cookies, advertising or analytics tools. It only stores the language you choose in your browser, to remember it on your next visit.</p>
+        <p>It is hosted on GitHub Pages. Like any web server, GitHub logs technical data about visits, such as the IP address, for security reasons. You can read the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.</p>
+      </div>
+    </section>
+
+    <!-- 15 -->
+    <section id="changes">
+      <h2><span lang="es">Cambios y contacto</span><span lang="en">Changes and contact</span></h2>
+      <div lang="es">
+        <p>Podemos actualizar esta política cuando cambie la Aplicación o la ley. Publicaremos la nueva versión en esta página con su fecha. Si el cambio es importante, también avisaremos dentro de la Aplicación.</p>
+        <p>Contacto: <span data-v="email">nuestro correo de contacto</span>.</p>
+      </div>
+      <div lang="en">
+        <p>We may update this policy when the App or the law changes. We will publish the new version on this page with its date. If the change is significant, we will also give notice inside the App.</p>
+        <p>Contact: <span data-v="email">our contact email</span>.</p>
+      </div>
+    </section>
+    </article>
   </main>
 
   <div id="site-footer"></div>

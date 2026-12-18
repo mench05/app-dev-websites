@@ -1,13 +1,10 @@
 <!doctype html>
-<html lang="es" data-lang="es"
-      data-title-es="Soporte y contacto · {studio}"
-      data-title-en="Support and contact · {studio}">
+<html lang="es" data-lang="es" data-title-es="Soporte y contacto" data-title-en="Support and contact">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Soporte y contacto / Support and contact</title>
-  <meta name="description" content="Ayuda, preguntas frecuentes y contacto. Help, frequently asked questions and contact.">
-  <meta name="theme-color" content="#6b4eff">
+  <meta name="description" content="Ayuda, preguntas frecuentes y contacto. Help, common questions and contact.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="alternate" hreflang="es" href="support.html?lang=es">
   <link rel="alternate" hreflang="en" href="support.html?lang=en">
@@ -20,151 +17,136 @@
     <noscript>
       <nav class="noscript-nav">
         <a href="index.html">Inicio / Home</a>
-        <a href="support.html">Soporte / Support</a>
         <a href="privacy.html">Privacidad / Privacy</a>
         <a href="terms.html">Términos / Terms</a>
+        <a href="support.html">Soporte / Support</a>
       </nav>
     </noscript>
   </div>
 
-  <main id="main" class="page">
-    <div class="wrap">
-      <header class="doc-head">
-        <h1><span lang="es">Soporte y contacto</span><span lang="en">Support and contact</span></h1>
-        <p class="lead">
-          <span lang="es">Mira primero las preguntas frecuentes. Si no encuentras la respuesta, escríbenos.</span>
-          <span lang="en">Check the frequently asked questions first. If you cannot find the answer, write to us.</span>
-        </p>
-      </header>
+  <main id="main" class="page wrap">
+    <h1><span lang="es">Soporte y contacto</span><span lang="en">Support and contact</span></h1>
+    <p class="sub">
+      <span lang="es">Mira primero las preguntas frecuentes. Si no encuentras la respuesta, escríbenos.</span>
+      <span lang="en">Check the common questions first. If the answer is not there, write to us.</span>
+    </p>
 
-      <section class="contact-card" aria-labelledby="contact-title">
-        <h2 id="contact-title"><span lang="es">Escríbenos</span><span lang="en">Write to us</span></h2>
-        <div class="field">
-          <label for="support-app">
-            <span lang="es">¿Sobre qué aplicación?</span><span lang="en">Which app is it about?</span>
-          </label>
-          <select id="support-app"></select>
-        </div>
-        <div class="contact-actions">
-          <a class="btn btn--accent" id="support-mail" href="#">
-            <span lang="es">Enviar un correo</span><span lang="en">Send an email</span>
-          </a>
-          <button class="btn btn--ghost" id="copy-mail" type="button" hidden>
-            <span lang="es">Copiar dirección</span><span lang="en">Copy address</span>
-          </button>
-        </div>
-        <p class="small">
-          <span lang="es">Correo: <span data-v="email">consulta el pie de página</span>. Respondemos en un plazo de 2 a 5 días laborables, en español o en inglés. Indica el modelo de tu dispositivo, la versión del sistema y la versión de la aplicación.</span>
-          <span lang="en">Email: <span data-v="email">see the page footer</span>. We reply within 2 to 5 working days, in Spanish or English. Please include your device model, system version and app version.</span>
-        </p>
-      </section>
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title"><span lang="es">Escríbenos</span><span lang="en">Write to us</span></h2>
+      <div class="contact-actions">
+        <a class="btn" id="support-mail" href="#"><span lang="es">Enviar un correo</span><span lang="en">Send an email</span></a>
+        <button class="btn btn--plain" id="copy-mail" type="button" hidden>
+          <span class="idle"><span lang="es">Copiar dirección</span><span lang="en">Copy address</span></span>
+          <span class="done" role="status"><span lang="es">Copiada</span><span lang="en">Copied</span></span>
+        </button>
+      </div>
+      <p class="small">
+        <span lang="es"><span data-v="email"></span>. Respondemos en 2 a 5 días laborables, en español o en inglés. Indica tu dispositivo, la versión del sistema y la versión del juego.</span>
+        <span lang="en"><span data-v="email"></span>. We reply within 2 to 5 working days, in Spanish or English. Please include your device, system version and game version.</span>
+      </p>
+    </section>
 
-      <div class="faq">
-        <h2><span lang="es">Preguntas frecuentes</span><span lang="en">Frequently asked questions</span></h2>
+    <section class="block faq">
+      <h2><span lang="es">Preguntas frecuentes</span><span lang="en">Common questions</span></h2>
 
-        <details data-if="offline">
-          <summary><span lang="es">¿Puedo jugar sin conexión?</span><span lang="en">Can I play offline?</span></summary>
-          <div>
-            <p lang="es">Sí. El juego funciona sin internet. <span data-if="ads">Los anuncios y sus recompensas necesitan conexión. </span><span data-if="iap">Comprar o restaurar compras también.</span></p>
-            <p lang="en">Yes. The game works without internet. <span data-if="ads">Ads and their rewards need a connection. </span><span data-if="iap">So does buying or restoring purchases.</span></p>
-          </div>
-        </details>
+      <details data-if="offline">
+      <summary><span><span lang="es">¿Puedo jugar sin conexión?</span><span lang="en">Can I play offline?</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Sí. El juego funciona sin internet. <span data-if="ads">Los anuncios y sus recompensas necesitan conexión. </span><span data-if="iap">Comprar o restaurar compras también.</span></p>
+        <p lang="en">Yes. The game works without internet. <span data-if="ads">Ads and their rewards need a connection. </span><span data-if="iap">So does buying or restoring purchases.</span></p>
+      </div>
+    </details>
 
-        <details>
-          <summary><span lang="es">He perdido mi progreso</span><span lang="en">I lost my progress</span></summary>
-          <div>
-            <p lang="es" data-unless="accounts">El progreso se guarda solo en tu dispositivo. Se pierde si desinstalas la aplicación o borras sus datos, y no podemos recuperarlo porque no tenemos copia. Al cambiar de teléfono, restaura la copia de seguridad de iCloud o de Google para conservarlo.</p>
-            <p lang="en" data-unless="accounts">Progress is stored only on your device. It is lost if you uninstall the app or clear its data, and we cannot recover it because we hold no copy. When changing phone, restore your iCloud or Google backup to keep it.</p>
-            <p lang="es" data-if="accounts">Si usas una cuenta, inicia sesión con la misma cuenta en el nuevo dispositivo para recuperar tu progreso.</p>
-            <p lang="en" data-if="accounts">If you use an account, sign in with the same account on the new device to recover your progress.</p>
-          </div>
-        </details>
+      <details>
+      <summary><span><span lang="es">He perdido mi progreso</span><span lang="en">I lost my progress</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es" data-unless="accounts">El progreso se guarda solo en tu dispositivo. Se pierde si desinstalas la aplicación o borras sus datos, y no podemos recuperarlo porque no tenemos copia. Al cambiar de teléfono, restaura la copia de seguridad de iCloud o de Google para conservarlo.</p>
+        <p lang="en" data-unless="accounts">Progress is stored only on your device. It is lost if you uninstall the app or clear its data, and we cannot recover it because we hold no copy. When changing phone, restore your iCloud or Google backup to keep it.</p>
+        <p lang="es" data-if="accounts">Si usas una cuenta, inicia sesión con la misma cuenta en el nuevo dispositivo para recuperar tu progreso.</p>
+        <p lang="en" data-if="accounts">If you use an account, sign in with the same account on the new device to recover your progress.</p>
+      </div>
+    </details>
 
-        <details data-if="iap">
-          <summary><span lang="es">¿Cómo restauro mis compras?</span><span lang="en">How do I restore my purchases?</span></summary>
-          <div>
-            <p lang="es">Abre los ajustes de la aplicación y pulsa «Restaurar compras» con la misma cuenta de Apple o de Google que usaste para comprar. Se recuperan las compras permanentes, como quitar anuncios. Las compras consumibles, como las monedas, no se pueden restaurar una vez gastadas.</p>
-            <p lang="en">Open the app's settings and tap "Restore purchases" while signed in to the same Apple or Google account you used to buy. Permanent purchases, such as removing ads, are recovered. Consumable purchases, such as coins, cannot be restored once spent.</p>
-          </div>
-        </details>
+      <details data-if="iap">
+      <summary><span><span lang="es">¿Cómo restauro mis compras?</span><span lang="en">How do I restore my purchases?</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Abre los ajustes de la aplicación y pulsa «Restaurar compras» con la misma cuenta de Apple o de Google que usaste para comprar. Se recuperan las compras permanentes, como quitar anuncios. Las compras consumibles, como las monedas, no se pueden restaurar una vez gastadas.</p>
+        <p lang="en">Open the app's settings and tap "Restore purchases" while signed in to the same Apple or Google account you used to buy. Permanent purchases, such as removing ads, are recovered. Consumable purchases, such as coins, cannot be restored once spent.</p>
+      </div>
+    </details>
 
-        <details data-if="iap">
-          <summary><span lang="es">He pagado y no he recibido la compra</span><span lang="en">I paid but did not receive my purchase</span></summary>
-          <div>
-            <p lang="es">Comprueba que tienes conexión, cierra la aplicación del todo y vuelve a abrirla. Las compras pendientes se entregan al iniciar. Si sigue sin aparecer, pulsa «Restaurar compras». Si no se resuelve, escríbenos con el número de pedido que aparece en el recibo de Apple o de Google.</p>
-            <p lang="en">Check that you are connected, fully close the app and open it again. Pending purchases are delivered at start-up. If it still does not appear, tap "Restore purchases". If that does not solve it, write to us with the order number shown on your Apple or Google receipt.</p>
-          </div>
-        </details>
+      <details data-if="iap">
+      <summary><span><span lang="es">He pagado y no he recibido la compra</span><span lang="en">I paid but did not receive my purchase</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Comprueba que tienes conexión, cierra la aplicación del todo y vuelve a abrirla. Las compras pendientes se entregan al iniciar. Si sigue sin aparecer, pulsa «Restaurar compras». Si no se resuelve, escríbenos con el número de pedido que aparece en el recibo de Apple o de Google.</p>
+        <p lang="en">Check that you are connected, fully close the app and open it again. Pending purchases are delivered at start-up. If it still does not appear, tap "Restore purchases". If that does not solve it, write to us with the order number shown on your Apple or Google receipt.</p>
+      </div>
+    </details>
 
-        <details data-if="iap">
-          <summary><span lang="es">¿Cómo pido un reembolso?</span><span lang="en">How do I request a refund?</span></summary>
-          <div>
-            <p lang="es">Los pagos y los reembolsos los gestionan las tiendas, no nosotros. En Apple, entra en <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. En Google Play, sigue <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">estas instrucciones</a>.</p>
-            <p lang="en">Payments and refunds are handled by the stores, not by us. For Apple, go to <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. For Google Play, follow <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">these instructions</a>.</p>
-          </div>
-        </details>
+      <details data-if="iap">
+      <summary><span><span lang="es">¿Cómo pido un reembolso?</span><span lang="en">How do I request a refund?</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Los pagos y los reembolsos los gestionan las tiendas, no nosotros. En Apple, entra en <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. En Google Play, sigue <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">estas instrucciones</a>.</p>
+        <p lang="en">Payments and refunds are handled by the stores, not by us. For Apple, go to <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>. For Google Play, follow <a href="https://support.google.com/googleplay/answer/2479637" rel="noopener">these instructions</a>.</p>
+      </div>
+    </details>
 
-        <details data-if="ads">
-          <summary><span lang="es">Los anuncios no cargan o no recibo la recompensa</span><span lang="en">Ads do not load or I do not get the reward</span></summary>
-          <div>
-            <p lang="es">Los anuncios necesitan conexión y no siempre hay uno disponible. Prueba de nuevo pasados unos minutos. La recompensa se entrega solo si el anuncio se reproduce hasta el final.</p>
-            <p lang="en">Ads need a connection and one is not always available. Try again after a few minutes. The reward is only granted if the ad plays to the end.</p>
-          </div>
-        </details>
+      <details data-if="ads">
+      <summary><span><span lang="es">Los anuncios no cargan o no recibo la recompensa</span><span lang="en">Ads do not load or I do not get the reward</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Los anuncios necesitan conexión y no siempre hay uno disponible. Prueba de nuevo pasados unos minutos. La recompensa se entrega solo si el anuncio se reproduce hasta el final.</p>
+        <p lang="en">Ads need a connection and one is not always available. Try again after a few minutes. The reward is only granted if the ad plays to the end.</p>
+      </div>
+    </details>
 
-        <details data-if="ads">
-          <summary><span lang="es">¿Cómo cambio mis preferencias de anuncios y seguimiento?</span><span lang="en">How do I change my ad and tracking preferences?</span></summary>
-          <div>
-            <div lang="es">
-              <p><strong>iPhone y iPad:</strong> Ajustes &gt; Privacidad y seguridad &gt; Rastreo, y activa o desactiva el permiso de la aplicación.</p>
-              <p><strong>Android:</strong> Ajustes &gt; Privacidad &gt; Anuncios, donde puedes restablecer o eliminar tu ID de publicidad.</p>
-              <p>También puedes pulsar el icono de información que aparece en los anuncios de Unity para gestionar tus datos. Más detalles en la <a href="privacy.html" data-app-link="privacy.html">política de privacidad</a>.</p>
-            </div>
-            <div lang="en">
-              <p><strong>iPhone and iPad:</strong> Settings &gt; Privacy &amp; Security &gt; Tracking, then turn the app's permission on or off.</p>
-              <p><strong>Android:</strong> Settings &gt; Privacy &gt; Ads, where you can reset or delete your Advertising ID.</p>
-              <p>You can also tap the information icon shown on Unity ads to manage your data. More details in the <a href="privacy.html" data-app-link="privacy.html">privacy policy</a>.</p>
-            </div>
-          </div>
-        </details>
-
-        <details>
-          <summary><span lang="es">La aplicación se cierra o va lenta</span><span lang="en">The app crashes or runs slowly</span></summary>
-          <div>
-            <p lang="es">Actualiza la aplicación y el sistema a su última versión, reinicia el dispositivo y comprueba que queda espacio libre. Si el problema sigue, escríbenos e indica el modelo del dispositivo, la versión del sistema y qué estabas haciendo cuando ocurrió.</p>
-            <p lang="en">Update the app and your system to the latest version, restart the device and check that there is free storage. If the problem continues, write to us with your device model, system version and what you were doing when it happened.</p>
-          </div>
-        </details>
-
-        <details>
-          <summary><span lang="es">Quiero informar de un error o proponer una idea</span><span lang="en">I want to report a bug or suggest an idea</span></summary>
-          <div>
-            <p lang="es">Escríbenos con el botón de arriba. Una captura de pantalla o un vídeo corto nos ayuda mucho.</p>
-            <p lang="en">Write to us using the button above. A screenshot or a short video helps a lot.</p>
-          </div>
-        </details>
-
-        <h2 id="delete-data"><span lang="es">Eliminar tus datos</span><span lang="en">Deleting your data</span></h2>
+      <details data-if="ads">
+      <summary><span><span lang="es">¿Cómo cambio mis preferencias de anuncios y seguimiento?</span><span lang="en">How do I change my ad and tracking preferences?</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
         <div lang="es">
-          <p><strong>Datos en tu dispositivo.</strong> Desinstala la aplicación, o borra sus datos desde los ajustes del sistema. Con eso se eliminan el progreso y los ajustes.</p>
-          <p data-if="ads"><strong>Datos publicitarios.</strong> Los trata Unity Ads. Pulsa el icono de información de cualquier anuncio de Unity para acceder a tus datos o pedir que se borren. También puedes restablecer tu identificador publicitario en los ajustes del sistema.</p>
-          <p data-if="accounts"><strong>Cuenta.</strong> Puedes borrar tu cuenta y sus datos desde los ajustes de la aplicación, o pedírnoslo por correo sin necesidad de tener la aplicación instalada.</p>
-          <p><strong>Cualquier otro dato.</strong> Escribe a <span data-v="email">nuestro correo</span> con el asunto «Eliminar datos» e indica la aplicación. Lo tramitaremos en un máximo de 30 días y te confirmaremos qué se ha borrado. Solo conservaremos lo que la ley nos obligue a guardar.</p>
+          <p><strong>iPhone y iPad:</strong> Ajustes &gt; Privacidad y seguridad &gt; Rastreo, y activa o desactiva el permiso de la aplicación.</p>
+          <p><strong>Android:</strong> Ajustes &gt; Privacidad &gt; Anuncios, donde puedes restablecer o eliminar tu ID de publicidad.</p>
+          <p>También puedes pulsar el icono de información que aparece en los anuncios de Unity para gestionar tus datos. Más detalles en la <a href="privacy.html">política de privacidad</a>.</p>
         </div>
         <div lang="en">
-          <p><strong>Data on your device.</strong> Uninstall the app, or clear its data in your system settings. That removes your progress and settings.</p>
-          <p data-if="ads"><strong>Advertising data.</strong> This is processed by Unity Ads. Tap the information icon on any Unity ad to access your data or ask for it to be deleted. You can also reset your advertising identifier in your system settings.</p>
-          <p data-if="accounts"><strong>Account.</strong> You can delete your account and its data from the app's settings, or ask us by email without needing to have the app installed.</p>
-          <p><strong>Any other data.</strong> Write to <span data-v="email">our email</span> with the subject "Delete data" and tell us which app. We will handle it within 30 days at most and confirm what has been erased. We will only keep what the law requires us to retain.</p>
+          <p><strong>iPhone and iPad:</strong> Settings &gt; Privacy &amp; Security &gt; Tracking, then turn the app's permission on or off.</p>
+          <p><strong>Android:</strong> Settings &gt; Privacy &gt; Ads, where you can reset or delete your Advertising ID.</p>
+          <p>You can also tap the information icon shown on Unity ads to manage your data. More details in the <a href="privacy.html">privacy policy</a>.</p>
         </div>
-
-        <h2><span lang="es">Documentos legales</span><span lang="en">Legal documents</span></h2>
-        <p>
-          <a href="privacy.html" data-app-link="privacy.html"><span lang="es">Política de privacidad</span><span lang="en">Privacy policy</span></a> ·
-          <a href="terms.html" data-app-link="terms.html"><span lang="es">Términos y condiciones</span><span lang="en">Terms and conditions</span></a>
-        </p>
       </div>
+    </details>
+
+      <details>
+      <summary><span><span lang="es">La aplicación se cierra o va lenta</span><span lang="en">The app crashes or runs slowly</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Actualiza la aplicación y el sistema a su última versión, reinicia el dispositivo y comprueba que queda espacio libre. Si el problema sigue, escríbenos e indica el modelo del dispositivo, la versión del sistema y qué estabas haciendo cuando ocurrió.</p>
+        <p lang="en">Update the app and your system to the latest version, restart the device and check that there is free storage. If the problem continues, write to us with your device model, system version and what you were doing when it happened.</p>
+      </div>
+    </details>
+
+      <details>
+      <summary><span><span lang="es">Quiero informar de un error o proponer una idea</span><span lang="en">I want to report a bug or suggest an idea</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Escríbenos con el botón de arriba. Una captura de pantalla o un vídeo corto nos ayuda mucho.</p>
+        <p lang="en">Write to us using the button above. A screenshot or a short video helps a lot.</p>
+      </div>
+    </details>
+    </section>
+
+    <section class="block" id="delete-data">
+      <h2><span lang="es">Eliminar tus datos</span><span lang="en">Deleting your data</span></h2>
+      <div lang="es">
+      <p><strong>Datos en tu dispositivo.</strong> Desinstala la aplicación, o borra sus datos desde los ajustes del sistema. Con eso se eliminan el progreso y los ajustes.</p>
+      <p data-if="ads"><strong>Datos publicitarios.</strong> Los trata Unity Ads. Pulsa el icono de información de cualquier anuncio de Unity para acceder a tus datos o pedir que se borren. También puedes restablecer tu identificador publicitario en los ajustes del sistema.</p>
+      <p data-if="accounts"><strong>Cuenta.</strong> Puedes borrar tu cuenta y sus datos desde los ajustes de la aplicación, o pedírnoslo por correo sin necesidad de tener la aplicación instalada.</p>
+      <p><strong>Cualquier otro dato.</strong> Escribe a <span data-v="email">nuestro correo</span> con el asunto «Eliminar datos». Lo tramitaremos en un máximo de 30 días y te confirmaremos qué se ha borrado. Solo conservaremos lo que la ley nos obligue a guardar.</p>
     </div>
+    <div lang="en">
+      <p><strong>Data on your device.</strong> Uninstall the app, or clear its data in your system settings. That removes your progress and settings.</p>
+      <p data-if="ads"><strong>Advertising data.</strong> This is processed by Unity Ads. Tap the information icon on any Unity ad to access your data or ask for it to be deleted. You can also reset your advertising identifier in your system settings.</p>
+      <p data-if="accounts"><strong>Account.</strong> You can delete your account and its data from the app's settings, or ask us by email without needing to have the app installed.</p>
+      <p><strong>Any other data.</strong> Write to <span data-v="email">our email</span> with the subject "Delete data". We will handle it within 30 days at most and confirm what has been erased. We will only keep what the law requires us to retain.</p>
+    </div>
+    </section>
   </main>
 
   <div id="site-footer"></div>
