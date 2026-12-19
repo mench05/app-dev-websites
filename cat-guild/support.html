@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es" data-lang="es" data-title-es="Soporte y contacto" data-title-en="Support and contact">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Soporte y contacto / Support and contact</title>
+  <meta name="description" content="Ayuda, preguntas frecuentes y contacto. Help, common questions and contact.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="es" href="support.html?lang=es">
+  <link rel="alternate" hreflang="en" href="support.html?lang=en">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</head>
+<body>
+  <div id="site-header">
+    <noscript>
+      <nav class="noscript-nav">
+        <a href="index.html">Inicio / Home</a>
+        <a href="privacy.html">Privacidad / Privacy</a>
+        <a href="terms.html">Términos / Terms</a>
+        <a href="support.html">Soporte / Support</a>
+      </nav>
+    </noscript>
+  </div>
+
+  <main id="main" class="page wrap">
+    <h1><span lang="es">Soporte y contacto</span><span lang="en">Support and contact</span></h1>
+    <p class="sub">
+      <span lang="es">Mira primero las preguntas frecuentes. Si no encuentras la respuesta, escríbenos.</span>
+      <span lang="en">Check the common questions first. If the answer is not there, write to us.</span>
+    </p>
+
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title"><span lang="es">Escríbenos</span><span lang="en">Write to us</span></h2>
+      <div class="contact-actions">
+        <a class="btn" id="support-mail" href="#"><span lang="es">Enviar un correo</span><span lang="en">Send an email</span></a>
+        <button class="btn btn--plain" id="copy-mail" type="button" hidden>
+          <span class="idle"><span lang="es">Copiar dirección</span><span lang="en">Copy address</span></span>
+          <span class="done" role="status"><span lang="es">Copiada</span><span lang="en">Copied</span></span>
+        </button>
+      </div>
+      <p class="small">
+        <span lang="es"><span data-v="email"></span>. Respondemos en 2 a 5 días laborables, en español o en inglés. Indica tu dispositivo, la versión del sistema y la versión del juego.</span>
+        <span lang="en"><span data-v="email"></span>. We reply within 2 to 5 working days, in Spanish or English. Please include your device, system version and game version.</span>
+      </p>
+    </section>
+
+    <section class="block faq">
+      <h2><span lang="es">Preguntas frecuentes</span><span lang="en">Common questions</span></h2>
+
+      <details data-if="offline">
+      <summary><span><span lang="es">¿Puedo jugar sin conexión?</span><span lang="en">Can I play offline?</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Sí. El juego funciona sin internet. <span data-if="ads">Los anuncios y sus recompensas necesitan conexión. </span><span data-if="iap">Comprar o restaurar compras también.</span></p>
+        <p lang="en">Yes. The game works without internet. <span data-if="ads">Ads and their rewards need a connection. </span><span data-if="iap">So does buying or restoring purchases.</span></p>
+      </div>
+    </details>
+
+      <details>
+      <summary><span><span lang="es">He perdido mi progreso</span><span lang="en">I lost my progress</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es" data-unless="accounts">El progreso se guarda en tu dispositivo y, opcionalmente, en tu iCloud. Si desinstalas la aplicación o borras sus datos sin tener iCloud o una copia, se pierde, y no podemos recuperarlo porque no tenemos copia. Si activas iCloud, el progreso se sincroniza entre tus dispositivos con tu cuenta de Apple (inicia sesión con el mismo Apple ID y activa iCloud para la aplicación). También puedes restaurar la copia de seguridad de iCloud al cambiar de iPhone.</p>
+        <p lang="en" data-unless="accounts">Progress is stored on your device and, optionally, in your iCloud. If you uninstall the app or clear its data without iCloud or a backup it is lost, and we cannot recover it because we hold no copy. If iCloud is enabled, progress syncs across your devices with your Apple account (sign in with the same Apple ID and enable iCloud for the app). You can also restore your iCloud backup when changing iPhone.</p>
+        <p lang="es" data-if="accounts">Si usas una cuenta, inicia sesión con la misma cuenta en el nuevo dispositivo para recuperar tu progreso.</p>
+        <p lang="en" data-if="accounts">If you use an account, sign in with the same account on the new device to recover your progress.</p>
+      </div>
+    </details>
+
+      <details data-if="iap">
+      <summary><span><span lang="es">¿Cómo restauro mis compras?</span><span lang="en">How do I restore my purchases?</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Abre los ajustes de la aplicación y pulsa «Restaurar compras» con la misma cuenta de Apple que usaste para comprar (Ajustes &gt; Restaurar compras). Se recupera «Quitar anuncios», que es permanente. El paquete de 50 gemas es consumible y no se puede restaurar una vez gastado.</p>
+        <p lang="en">Open the app's settings and tap "Restore purchases" while signed in to the same Apple account you used to buy (Settings &gt; Restore purchases). "Remove Ads", which is permanent, is recovered. The 50 gems pack is consumable and cannot be restored once spent.</p>
+      </div>
+    </details>
+
+      <details data-if="iap">
+      <summary><span><span lang="es">He pagado y no he recibido la compra</span><span lang="en">I paid but did not receive my purchase</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Comprueba que tienes conexión, cierra la aplicación del todo y vuelve a abrirla. Las compras pendientes se entregan al iniciar. Si sigue sin aparecer, pulsa «Restaurar compras». Si no se resuelve, escríbenos con el número de pedido que aparece en el recibo de Apple.</p>
+        <p lang="en">Check that you are connected, fully close the app and open it again. Pending purchases are delivered at start-up. If it still does not appear, tap "Restore purchases". If that does not solve it, write to us with the order number shown on your Apple receipt.</p>
+      </div>
+    </details>
+
+      <details data-if="iap">
+      <summary><span><span lang="es">¿Cómo pido un reembolso?</span><span lang="en">How do I request a refund?</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Los pagos y los reembolsos los gestionan las tiendas, no nosotros. Entra en <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+        <p lang="en">Payments and refunds are handled by the stores, not by us. Go to <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+      </div>
+    </details>
+
+      <details data-if="ads">
+      <summary><span><span lang="es">Los anuncios no cargan o no recibo la recompensa</span><span lang="en">Ads do not load or I do not get the reward</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Los anuncios necesitan conexión y no siempre hay uno disponible. Prueba de nuevo pasados unos minutos. La recompensa se entrega solo si el anuncio se reproduce hasta el final.</p>
+        <p lang="en">Ads need a connection and one is not always available. Try again after a few minutes. The reward is only granted if the ad plays to the end.</p>
+      </div>
+    </details>
+
+      <details data-if="ads">
+      <summary><span><span lang="es">¿Cómo cambio mis preferencias de anuncios y seguimiento?</span><span lang="en">How do I change my ad and tracking preferences?</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <div lang="es">
+          <p><strong>iPhone:</strong> Ajustes &gt; Privacidad y seguridad &gt; Rastreo, y activa o desactiva el permiso de la aplicación. También puedes usar el interruptor en los ajustes del juego.</p>
+          <p>Más detalles en la <a href="privacy.html">política de privacidad</a>.</p>
+        </div>
+        <div lang="en">
+          <p><strong>iPhone:</strong> Settings &gt; Privacy &amp; Security &gt; Tracking, then turn the app's permission on or off. You can also use the toggle in the game's settings.</p>
+          <p>More details in the <a href="privacy.html">privacy policy</a>.</p>
+        </div>
+      </div>
+    </details>
+
+      <details>
+      <summary><span><span lang="es">La aplicación se cierra o va lenta</span><span lang="en">The app crashes or runs slowly</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Actualiza la aplicación y el sistema a su última versión, reinicia el dispositivo y comprueba que queda espacio libre. Si el problema sigue, escríbenos e indica el modelo del dispositivo, la versión del sistema y qué estabas haciendo cuando ocurrió.</p>
+        <p lang="en">Update the app and your system to the latest version, restart the device and check that there is free storage. If the problem continues, write to us with your device model, system version and what you were doing when it happened.</p>
+      </div>
+    </details>
+
+      <details>
+      <summary><span><span lang="es">Quiero informar de un error o proponer una idea</span><span lang="en">I want to report a bug or suggest an idea</span></span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12"/></svg></summary>
+      <div>
+        <p lang="es">Escríbenos con el botón de arriba. Una captura de pantalla o un vídeo corto nos ayuda mucho.</p>
+        <p lang="en">Write to us using the button above. A screenshot or a short video helps a lot.</p>
+      </div>
+    </details>
+    </section>
+
+    <section class="block" id="delete-data">
+      <h2><span lang="es">Eliminar tus datos</span><span lang="en">Deleting your data</span></h2>
+      <div lang="es">
+      <p><strong>Datos en tu dispositivo.</strong> Desinstala la aplicación, o borra sus datos desde los ajustes del sistema. Con eso se eliminan el progreso y los ajustes.</p>
+      <p><strong>Datos en iCloud.</strong> Bórralos en Ajustes &gt; [tu nombre] &gt; iCloud &gt; Gestionar almacenamiento &gt; Cat Guild. Nosotros no tenemos acceso a ellos.</p>
+      <p data-if="ads"><strong>Datos publicitarios.</strong> Los tratan Unity LevelPlay y sus redes asociadas. Consulta la <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">política de privacidad de Unity</a> para acceder a tus datos o pedir que se borren. También puedes desactivar el seguimiento en Ajustes &gt; Privacidad y seguridad &gt; Rastreo.</p>
+      <p data-if="accounts"><strong>Cuenta.</strong> Puedes borrar tu cuenta y sus datos desde los ajustes de la aplicación, o pedírnoslo por correo sin necesidad de tener la aplicación instalada.</p>
+      <p><strong>Cualquier otro dato.</strong> Escribe a <span data-v="email">nuestro correo</span> con el asunto «Eliminar datos». Lo tramitaremos en un máximo de 30 días y te confirmaremos qué se ha borrado. Solo conservaremos lo que la ley nos obligue a guardar.</p>
+    </div>
+    <div lang="en">
+      <p><strong>Data on your device.</strong> Uninstall the app, or clear its data in your system settings. That removes your progress and settings.</p>
+      <p><strong>iCloud data.</strong> Delete it in Settings &gt; [your name] &gt; iCloud &gt; Manage Storage &gt; Cat Guild. We have no access to it.</p>
+      <p data-if="ads"><strong>Advertising data.</strong> This is processed by Unity LevelPlay and its partner networks. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity's privacy policy</a> to access your data or ask for it to be deleted. You can also turn off tracking in Settings &gt; Privacy &amp; Security &gt; Tracking.</p>
+      <p data-if="accounts"><strong>Account.</strong> You can delete your account and its data from the app's settings, or ask us by email without needing to have the app installed.</p>
+      <p><strong>Any other data.</strong> Write to <span data-v="email">our email</span> with the subject "Delete data". We will handle it within 30 days at most and confirm what has been erased. We will only keep what the law requires us to retain.</p>
+    </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
