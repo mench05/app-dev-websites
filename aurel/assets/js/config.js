@@ -10,8 +10,8 @@ window.SITE = {
   app: {
     name: "AUREL",
     tagline: {
-      es: "Widgets para CarPlay, la pantalla de inicio y StandBy: reloj, tiempo, próxima cita, aparcamiento y más.",
-      en: "Widgets for CarPlay, the Home Screen and StandBy: clock, weather, next appointment, parking and more."
+      es: "Widgets para CarPlay: reloj, tiempo, próxima cita, aparcamiento y más.",
+      en: "Widgets for CarPlay: clock, weather, next appointment, parking and more."
     },
     // "released" (publicada) | "soon" (próximamente) | "dev" (en desarrollo)
     status: "soon",
@@ -23,7 +23,7 @@ window.SITE = {
     // Deciden qué apartados salen en privacidad, términos y soporte.
     features: {
       ads: false,       // muestra anuncios
-      iap: false,       // tiene compras integradas
+      iap: true,        // tiene compras integradas
       analytics: false, // envía estadísticas o informes de fallos
       accounts: false,  // tiene cuentas o guardado en la nube
       offline: false    // se puede usar sin conexión
