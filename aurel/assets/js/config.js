@@ -15,7 +15,7 @@ window.SITE = {
     },
     // "released" (publicada) | "soon" (próximamente) | "dev" (en desarrollo)
     status: "soon",
-    platforms: ["iPhone", "iPad"],
+    platforms: ["iPhone"],
     // Icono cuadrado opcional. "" para no mostrarlo.
     icon: "assets/img/icon.png",
     // Enlaces de las tiendas. "" mientras no exista.
