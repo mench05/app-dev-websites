@@ -39,5 +39,5 @@ window.SITE = {
   },
 
   // Fecha de la última revisión de los textos legales (AAAA-MM-DD).
-  legal: { privacyUpdated: "2026-12-20", termsUpdated: "2026-12-20" }
+  legal: { privacyUpdated: "2026-12-22", termsUpdated: "2026-12-22" }
 };
