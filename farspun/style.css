@@ -1,0 +1,24 @@
+:root { --paper: #f6f8fd; --ink: #111a30; --quiet: #56617a; --line: #d9e0ec; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --paper: #0a0e19; --ink: #f2f5fb; --quiet: #a3adc2; --line: #28314a; } }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+.lines { height: 56px; background: url(lines.svg) 0 0 / 100% 100% no-repeat; }
+main, nav { width: min(100% - 2.5rem, 38rem); margin-inline: auto; }
+nav { display: flex; align-items: center; gap: 1.25rem; padding-block: 1rem; }
+nav .home { margin-right: auto; font-weight: 700; text-decoration: none; }
+nav a { padding-block: .6rem; }
+article { padding-block: 1.5rem 3rem; }
+article + article { border-top: 1px solid var(--line); padding-top: 3rem; }
+h1 { margin: 0; font-size: clamp(2rem, 7vw, 2.75rem); line-height: 1.1; letter-spacing: -.025em; }
+h2 { margin: 2.25rem 0 .5rem; font-size: 1.25rem; line-height: 1.25; }
+p { margin: 0 0 1em; }
+ul { margin: 0 0 1em; padding-left: 1.2rem; }
+li { margin-bottom: .35em; }
+.icon { display: block; width: 88px; height: 88px; margin-bottom: 1.5rem; border-radius: 20px; }
+.lead { margin-top: 1rem; font-size: 1.2rem; line-height: 1.5; }
+.date { margin-top: .5rem; color: var(--quiet); }
+.links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: 2.5rem 0 0; color: var(--quiet); }
+.links a { padding-block: .6rem; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
